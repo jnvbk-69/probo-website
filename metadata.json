@@ -1,0 +1,6 @@
+{
+  "name": "Probo",
+  "description": "Opinion trading exchange for live sports, crypto, finance, and current events with binary Yes/No order books.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
